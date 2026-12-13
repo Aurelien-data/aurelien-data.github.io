@@ -152,15 +152,16 @@ nav ul a:hover{color:#fff}
 .filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
 .filters button{font-family:'Roboto Mono',monospace;font-weight:500;font-size:.78rem;border:1.5px solid var(--petrol);background:transparent;color:var(--petrol);padding:7px 15px;border-radius:99px;cursor:pointer}
 .filters button.on,.filters button:hover{background:var(--petrol);color:#fff}
-.reals{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.reals{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 36px}
 .real{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
 .real.feat{border-color:var(--petrol)}
-.shot{position:relative;aspect-ratio:16/9;background:var(--petrol);overflow:hidden}
-.shot-ph{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;color:var(--soft);font-size:.84rem;text-align:center}
-.shot-ph b{color:#fff}
-.shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top;z-index:1;background:#fff;cursor:zoom-in}
-.real-body{padding:18px 20px 20px;display:flex;flex-direction:column;flex:1}
-.real h3{font-size:1.05rem;color:var(--petrol);margin:8px 0 6px}
+.real-head{padding:24px 26px 18px}
+.shot{position:relative;aspect-ratio:16/10;background:var(--ice);border-top:1px solid var(--line);border-bottom:1px solid var(--line);overflow:hidden}
+.shot-ph{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;color:var(--grey-d);font-size:.84rem;text-align:center}
+.shot-ph b{color:var(--petrol)}
+.shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:center;z-index:1;background:var(--ice);cursor:zoom-in}
+.real-body{padding:22px 26px 28px;display:flex;flex-direction:column;flex:1}
+.real h3{font-size:1.1rem;color:var(--petrol);margin:12px 0 0}
 .real p{font-size:.92rem;color:var(--txt);flex:1}
 .real .lnk{margin-top:12px;display:inline-block}
 .subs{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
@@ -169,7 +170,7 @@ nav ul a:hover{color:#fff}
 .real.hide{display:none}
 .more-bar{text-align:center;margin-top:26px}
 .more-bar .btn i{vertical-align:-2px;margin-left:6px}
-@media(max-width:760px){.reals{grid-template-columns:1fr}}
+@media(max-width:760px){.reals{grid-template-columns:1fr;gap:30px}}
 
 /* Projets */
 .proj-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
@@ -399,10 +400,9 @@ footer{background:#052b3f;text-align:center;padding:22px;font-size:.8rem;color:v
 
     <div class="reals">
       <article class="real feat" data-cat="bi">
+        <div class="real-head"><div><span class="st client">Projet client</span></div><h3>Ervent — Rapports Power BI Finance &amp; Production</h3></div>
         <div class="shot"><div class="shot-ph"><b>Capture à venir</b><span>Matrice SIG</span></div><img class="zoom" src="https://raw.githubusercontent.com/Aurelien-data/aurelien-data.github.io/main/ervent-sig.png" alt="Ervent : matrice SIG" onerror="this.style.display='none'"></div>
         <div class="real-body">
-          <div><span class="st client">Projet client</span></div>
-          <h3>Ervent — Rapports Power BI Finance &amp; Production</h3>
           <p>Un jeu de rapports pour piloter la performance financière et le suivi de production d'une PME industrielle.</p>
           <div class="subs"><span class="sub"><b>Finance</b> · CA + DSO</span><span class="sub"><b>Finance</b> · CE + SIG</span><span class="sub"><b>Production</b> · Suivi d'activité</span></div>
           <div><span class="tag">Power BI</span><span class="tag">DAX</span><span class="tag">SQL</span></div>
@@ -410,10 +410,9 @@ footer{background:#052b3f;text-align:center;padding:22px;font-size:.8rem;color:v
       </article>
 
       <article class="real" data-cat="ia">
+        <div class="real-head"><div><span class="st live">Opérationnel</span></div><h3>Assistant IA conversationnel — Chesscom Analytics</h3></div>
         <div class="shot"><div class="shot-ph"><b>Capture à venir</b></div><img class="zoom" src="https://raw.githubusercontent.com/Aurelien-data/aurelien-data.github.io/main/chesscom.png" alt="Agent IA Chesscom Analytics" onerror="this.style.display='none'"></div>
         <div class="real-body">
-          <div><span class="st live">Opérationnel</span></div>
-          <h3>Assistant IA conversationnel — Chesscom Analytics</h3>
           <p>Posez vos questions en français, l'assistant interroge les données et répond avec des chiffres. Démo sur demande.</p>
           <div><span class="tag">Assistant IA</span><span class="tag">Python</span><span class="tag">Streamlit</span></div>
           <a class="link lnk" href="#contact">Demander une démo →</a>
@@ -421,10 +420,9 @@ footer{background:#052b3f;text-align:center;padding:22px;font-size:.8rem;color:v
       </article>
 
       <article class="real" data-cat="ia">
+        <div class="real-head"><div><span class="st live">Opérationnel</span> <span class="st demo">Projet vitrine</span></div><h3>Agent de prospection APBI</h3></div>
         <div class="shot"><div class="shot-ph"><b>Capture à venir</b></div><img class="zoom" src="https://raw.githubusercontent.com/Aurelien-data/aurelien-data.github.io/main/agent-prospection.png" alt="Agent de prospection APBI" onerror="this.style.display='none'"></div>
         <div class="real-body">
-          <div><span class="st live">Opérationnel</span> <span class="st demo">Projet vitrine</span></div>
-          <h3>Agent de prospection APBI</h3>
           <p>Mon propre agent de prospection : il repère et qualifie des prospects ciblés, prépare des messages personnalisés et me les soumet. L'agent prépare, je valide. Le même principe s'adapte à votre activité.</p>
           <div><span class="tag">Agent IA</span><span class="tag">Automatisation</span><span class="tag">Prospection</span></div>
           <a class="link lnk" href="#contact">Demander une démo →</a>
@@ -432,10 +430,9 @@ footer{background:#052b3f;text-align:center;padding:22px;font-size:.8rem;color:v
       </article>
 
       <article class="real more" data-cat="ia">
+        <div class="real-head"><div><span class="st live">Opérationnel</span></div><h3>Agent de recherche d'emploi</h3></div>
         <div class="shot"><div class="shot-ph"><b>Capture à venir</b></div><img class="zoom" src="https://raw.githubusercontent.com/Aurelien-data/aurelien-data.github.io/main/agent-emploi.png" alt="Agent de recherche d'emploi" onerror="this.style.display='none'"></div>
         <div class="real-body">
-          <div><span class="st live">Opérationnel</span></div>
-          <h3>Agent de recherche d'emploi</h3>
           <p>Un agent qui collecte les offres, les note selon mon profil, les envoie dans Notion pour validation et suit mes candidatures. L'agent prépare, je décide. Transposable à tout besoin de veille ou de prospection.</p>
           <div><span class="tag">Agent IA</span><span class="tag">Automatisation</span></div>
           <a class="link lnk" href="https://best-secure-14c.notion.site/README-agent-emploi-07a2fd024ec382988a1f8124371d5d67" target="_blank" rel="noopener">Voir le fonctionnement (README) →</a>
@@ -443,10 +440,9 @@ footer{background:#052b3f;text-align:center;padding:22px;font-size:.8rem;color:v
       </article>
 
       <article class="real" data-cat="app">
+        <div class="real-head"><div><span class="st cours">MVP en test</span> <span class="st demo">Projet vitrine</span></div><h3>App Crypto Compass — comparateur de cryptos pour débutants</h3></div>
         <div class="shot"><div class="shot-ph"><b>Capture à venir</b></div><img class="zoom" src="https://raw.githubusercontent.com/Aurelien-data/aurelien-data.github.io/main/crypto-compass.png" alt="App Crypto Compass : vue marché" onerror="this.style.display='none'"></div>
         <div class="real-body">
-          <div><span class="st cours">MVP en test</span> <span class="st demo">Projet vitrine</span></div>
-          <h3>App Crypto Compass — comparateur de cryptos pour débutants</h3>
           <p>Une application en français qui compare une quarantaine de cryptos à Bitcoin : performance à 30, 90 et 180 jours, RSI, tendance, fiches pédagogiques et sources des données. Un outil pour voir clair, qui décrit le marché sans jamais conseiller d'investir.</p>
           <div><span class="tag">Python</span><span class="tag">Streamlit</span><span class="tag">Plotly</span><span class="tag">SQLite</span></div>
           <a class="link lnk" href="#contact">Demander une démo →</a>
@@ -454,10 +450,9 @@ footer{background:#052b3f;text-align:center;padding:22px;font-size:.8rem;color:v
       </article>
 
       <article class="real more" data-cat="bi">
+        <div class="real-head"><div><span class="st offre">Offre</span></div><h3>Power BI Finance</h3></div>
         <div class="shot"><div class="shot-ph"><b>Capture à venir</b></div><img class="zoom" src="https://raw.githubusercontent.com/Aurelien-data/aurelien-data.github.io/main/power-bi-finance.png" alt="Power BI Finance" onerror="this.style.display='none'"></div>
         <div class="real-body">
-          <div><span class="st offre">Offre</span></div>
-          <h3>Power BI Finance</h3>
           <p>Un tableau de bord financier prêt à déployer : chiffre d'affaires, charges externes, rentabilité et soldes intermédiaires de gestion (SIG).</p>
           <div><span class="tag">Power BI</span><span class="tag">Finance</span></div>
           <a class="link lnk" href="docs/power-bi-finance.pdf" target="_blank" rel="noopener">Télécharger la plaquette →</a>
@@ -465,10 +460,9 @@ footer{background:#052b3f;text-align:center;padding:22px;font-size:.8rem;color:v
       </article>
 
       <article class="real more" data-cat="bi">
+        <div class="real-head"><div><span class="st offre">Offre</span></div><h3>Scoring ESG / CSRD</h3></div>
         <div class="shot"><div class="shot-ph"><b>Capture à venir</b></div><img class="zoom" src="https://raw.githubusercontent.com/Aurelien-data/aurelien-data.github.io/main/esg-csrd.png" alt="Scoring ESG CSRD" onerror="this.style.display='none'"></div>
         <div class="real-body">
-          <div><span class="st offre">Offre</span></div>
-          <h3>Scoring ESG / CSRD</h3>
           <p>Évaluez votre niveau de conformité et suivez vos indicateurs de durabilité dans un rapport unique.</p>
           <div><span class="tag">Power BI</span><span class="tag">ESG / CSRD</span></div>
           <a class="link lnk" href="docs/esg-scoring-csrd.pdf" target="_blank" rel="noopener">Télécharger la plaquette →</a>
