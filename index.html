@@ -160,6 +160,7 @@ nav ul a:hover{color:#fff}
 .shot-ph{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;color:var(--grey-d);font-size:.84rem;text-align:center}
 .shot-ph b{color:var(--petrol)}
 .shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:center;z-index:1;background:var(--ice);cursor:zoom-in}
+.shot video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:center;z-index:1;background:var(--ice)}
 .real-body{padding:22px 26px 28px;display:flex;flex-direction:column;flex:1}
 .real h3{font-size:1.1rem;color:var(--petrol);margin:12px 0 0}
 .real p{font-size:.92rem;color:var(--txt);flex:1}
@@ -441,7 +442,7 @@ footer{background:#052b3f;text-align:center;padding:22px;font-size:.8rem;color:v
 
       <article class="real" data-cat="app">
         <div class="real-head"><div><span class="st cours">MVP en test</span> <span class="st demo">Projet vitrine</span></div><h3>App Crypto Compass — comparateur de cryptos pour débutants</h3></div>
-        <div class="shot"><div class="shot-ph"><b>Capture à venir</b></div><img class="zoom" src="https://raw.githubusercontent.com/Aurelien-data/aurelien-data.github.io/main/Crypto_Compass_teaser.gif" alt="Teaser de l'app Crypto Compass" onerror="this.style.display='none'"></div>
+        <div class="shot"><div class="shot-ph"><b>Capture à venir</b></div><video src="crypto-compass-teaser-v6.mp4" poster="https://raw.githubusercontent.com/Aurelien-data/aurelien-data.github.io/main/crypto-compass.png" autoplay muted loop playsinline preload="metadata" aria-label="Teaser de l'app Crypto Compass" onerror="this.style.display='none'"></video></div>
         <div class="real-body">
           <p>Une application en français qui compare une quarantaine de cryptos à Bitcoin : performance à 30, 90 et 180 jours, RSI, tendance, fiches pédagogiques et sources des données. Un outil pour voir clair, qui décrit le marché sans jamais conseiller d'investir.</p>
           <div><span class="tag">Python</span><span class="tag">Streamlit</span><span class="tag">Plotly</span><span class="tag">SQLite</span></div>
